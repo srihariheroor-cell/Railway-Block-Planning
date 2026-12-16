@@ -1,0 +1,2 @@
+station_id,station_code,station_name,state,division_zone,configuration_type,latitude,longitude,data_source,simulation_status,notes
+STN_YNK,YNK,Yelahanka Railway Station,Karnataka,South Western Railway (SBC Division),DOUBLE_LINE,13.1007,77.5963,SRC_PUB_REF_YNK,PUBLIC_REFERENCE,"Station identity and coordinates from public reference; operational track topology and schedules in this prototype are synthetic."

@@ -1,0 +1,5 @@
+source_id,source_name,classification,description,reliability_notes,last_updated
+SRC_PUB_REF_YNK,Public Station Reference (YNK),PUBLIC_REFERENCE,Publicly known station name and approximate coordinates for Yelahanka Railway Station (Karnataka).,Does not contain official internal track diagrams or signalling interlocking tables.,2026-12-16
+SRC_SYN_PROTO,Prototype Synthetic Timetable Generator,SIMULATED,Synthetic demonstration train movements and track assignments created for college project evaluation.,NOT real Indian Railways operational data. Created solely to exercise optimization constraints.,2026-12-16
+SRC_EST_OCC_MODEL,Configurable Occupancy Estimation Module,ESTIMATED,Track occupancy intervals derived from scheduled arrival/departure or passage duration models using assumptions.json.,Depends on prototype margin parameters; not live axle-counter or track-circuit telemetry.,2026-12-16
+SRC_UNVERIFIED_EXT,Unverified External Placeholder,UNVERIFIED,Placeholder classification for records lacking verified physical track or occupancy confirmation.,Must trigger UI warnings and block optimization if essential occupancy coverage is incomplete.,2026-12-16

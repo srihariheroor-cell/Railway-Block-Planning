@@ -1,0 +1,53 @@
+{
+  "prototype_disclaimer": "All priority weights, clearance buffers, occupancy margins, and penalties are prototype demonstration assumptions, NOT official Indian Railways operating rules.",
+  "planning_horizon": {
+    "timezone": "Asia/Kolkata",
+    "start_time": "00:00",
+    "end_time": "24:00",
+    "start_minute": 0,
+    "end_minute": 1440,
+    "candidate_interval_minutes": 15
+  },
+  "clearance_buffers": {
+    "default_before_minutes": 15,
+    "default_after_minutes": 15,
+    "min_allowed_minutes": 5,
+    "max_allowed_minutes": 60
+  },
+  "occupancy_estimation": {
+    "stopping_assumption_id": "ASM_STOP_STD_V1",
+    "stopping_approach_margin_minutes": 5,
+    "stopping_departure_margin_minutes": 3,
+    "passing_assumption_id": "ASM_PASS_STD_V1",
+    "passing_passage_duration_minutes": 6,
+    "shared_resource_assumption_id": "ASM_SHARED_RES_V1",
+    "shared_resource_pre_margin_minutes": 5
+  },
+  "priority_weights": {
+    "RAJDHANI_EXPRESS": 10.0,
+    "SUPERFAST_EXPRESS": 9.0,
+    "EXPRESS": 7.0,
+    "PASSENGER_MEMU": 4.0,
+    "FREIGHT": 3.0,
+    "MAINTENANCE_SPECIAL": 2.0
+  },
+  "operational_penalties": {
+    "proximity_window_minutes": 60,
+    "proximity_penalty_per_priority": 1.5,
+    "daytime_peak_hours": [7, 8, 9, 10, 17, 18, 19, 20],
+    "daytime_peak_penalty": 25.0,
+    "shared_resource_near_penalty": 12.0,
+    "midnight_boundary_penalty": 5.0
+  },
+  "diversion_policy": {
+    "allow_diversion_default": false,
+    "diversion_infrastructure_verified": false,
+    "diversion_capacity_verified": false,
+    "diversion_direction_compatible": false,
+    "diversion_operating_permission": false
+  },
+  "provenance_policy": {
+    "warn_on_classifications": ["SIMULATED", "ESTIMATED", "UNVERIFIED"],
+    "reject_on_missing_occupancy": true
+  }
+}
